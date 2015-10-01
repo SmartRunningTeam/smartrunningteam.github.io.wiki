@@ -1,5 +1,3 @@
-# Structure
-
 ## Jekyll
 This website uses Jekyll to build static webpages. All the data is stored in ```.yml``` files in the ```_data``` folder.
 
