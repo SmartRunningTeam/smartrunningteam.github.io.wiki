@@ -74,6 +74,8 @@ Na ```wedstrijden:``` dient er een opsomming te komen van al je wedstrijden (zov
 
 Elke wedstrijd moeten minstens een ```datum```, ```plaats```, ```naam``` en ```discipline``` hebben. Andere waarden zoals ```prestatie```, ```CR```, ```totDeelnemers```,... zijn zeker aan te raden, maar niet noodzakelijk.
 
+**Vergeet tijden niet tussen quotes `" "` te plaatsen!** Zie voorbeeld bovenaan.
+
 Voor ```prestatie``` respecteren we de ```HH:mm:ss.hh``` notatie.
 
 |Afkorting|tijdswaarde|
