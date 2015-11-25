@@ -65,7 +65,7 @@ Helemaal achteraan, vlak voor `'></iframe>` staat je persoonlijke ```strava_widg
 
 Als je voorige stappen doorlopen hebt, moet je enkel die laatste code copy-pasten naar je ```.yml``` bestandje.
 
-** Heb je geen Strava, negeer dit en verwijder `strava_id` en `strava_widget` uit je `.yml` bestand. **
+**Heb je geen Strava, negeer dit en verwijder `strava_id` en `strava_widget` uit je `.yml` bestand.**
 
 #### Wedstrijden
 Wedstrijden kan je het best in aflopende chronologische volgorde in het bestand zetten. (Laatste wedstrijden bovenaan dus!)
