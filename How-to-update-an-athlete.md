@@ -7,15 +7,22 @@ _data
 atleet
 ├── VoornaamFamilienaam.html
 └── [Small .html files for every athlete]
-img/atleten
-├── VoornaamFamilienaam.jpg
-└── [Profile picture 300 x 300px]
+img
+├── atleet
+│   └── VoornaamFamilienaam.jpg
+├── atleten
+│   ├── VoornaamFamilienaam.jpg
+│   ├── [Profile picture 300 x 300px]
+.   .
 ```
 
 # How to update our website?
 ## Profielfoto
 
 Profielfoto's worden opgeslagen in de ```img/atleten``` map. Dit dienen ```.jpg``` bestanden te zijn met een grote van 300 x 300px. [Als je last hebt met de 300 x 300px laat je het me (Wout) maar weten!]
+
+## Banner foto
+De banners zijn opgeslagen in `img/atleet`. Ook dit zijn `.jpg`bestanden. Mogelijks moeten deze aan de bovenkant bijgesneden worden.
 
 ## Data
 ### Structuur .yml bestand
@@ -57,6 +64,8 @@ Voor het Strava widget druk je op *mijn profiel* -> *rechtse kolom* -> *Share yo
 Helemaal achteraan, vlak voor `'></iframe>` staat je persoonlijke ```strava_widget```.
 
 Als je voorige stappen doorlopen hebt, moet je enkel die laatste code copy-pasten naar je ```.yml``` bestandje.
+
+** Heb je geen Strava, negeer dit en verwijder `strava_id` en `strava_widget` uit je `.yml` bestand. **
 
 #### Wedstrijden
 Wedstrijden kan je het best in aflopende chronologische volgorde in het bestand zetten. (Laatste wedstrijden bovenaan dus!)
