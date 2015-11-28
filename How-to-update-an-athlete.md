@@ -65,7 +65,7 @@ Helemaal achteraan, vlak voor `'></iframe>` staat je persoonlijke ```strava_widg
 
 Als je voorige stappen doorlopen hebt, moet je enkel die laatste code copy-pasten naar je ```.yml``` bestandje.
 
-** Heb je geen Strava, negeer dit en verwijder `strava_id` en `strava_widget` uit je `.yml` bestand. **
+**Heb je geen Strava, negeer dit en verwijder `strava_id` en `strava_widget` uit je `.yml` bestand.**
 
 #### Wedstrijden
 Wedstrijden kan je het best in aflopende chronologische volgorde in het bestand zetten. (Laatste wedstrijden bovenaan dus!)
@@ -73,6 +73,8 @@ Wedstrijden kan je het best in aflopende chronologische volgorde in het bestand 
 Na ```wedstrijden:``` dient er een opsomming te komen van al je wedstrijden (zoveel als je wilt!). Zoals in het voorbeeld hierboven **moet** elke wedstrijd beginnen met *2x spatie + '-'* . Andere variabelen die bij dezelfde wedstrijd horen dienen vooraf gegaan te worden met *4x spatie*. (Te moeilijk uitgelegd? Je kan spieken in het voorbeeld, of in ```WoutVierbergen.yml```)
 
 Elke wedstrijd moeten minstens een ```datum```, ```plaats```, ```naam``` en ```discipline``` hebben. Andere waarden zoals ```prestatie```, ```CR```, ```totDeelnemers```,... zijn zeker aan te raden, maar niet noodzakelijk.
+
+**Vergeet tijden niet tussen quotes `" "` te plaatsen!** Zie voorbeeld bovenaan.
 
 Voor ```prestatie``` respecteren we de ```HH:mm:ss.hh``` notatie.
 
